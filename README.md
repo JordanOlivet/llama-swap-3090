@@ -48,7 +48,7 @@ Known limit: a request that turns thinking off the Anthropic way (`"thinking": {
 
 ## Build
 
-`docker build -t llama-swap-3090 --build-arg JOBS=$(nproc) .`, or the `Image` workflow, started by hand. To follow a llama-swap release, change `LLAMA_SWAP_TAG` in the `Dockerfile`, run the workflow, check the dated image, then run it again with `latest` ticked.
+`docker build -t llama-swap-3090 --build-arg JOBS=$(nproc) .`, or the `Image` workflow, started by hand. To follow a llama-swap release, change `LLAMA_SWAP_TAG` in the `Dockerfile`, run the workflow (about 25 minutes), check the dated image, then run it again with `promote` ticked: `latest` moves to that same image, nothing is rebuilt.
 
 ## Licences
 
